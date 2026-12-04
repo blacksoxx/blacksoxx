@@ -6,17 +6,17 @@
 <line x1="182" y1="56" x2="182" y2="190" stroke="#c3c2b7"/>
 <text x="170" y="67" font-size="12" font-weight="400" fill="#52514e" text-anchor="end">Go</text>
 <path d="M182,56 h182 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-182 z" fill="#2a78d6"/>
-<text x="376" y="67" font-size="12" font-weight="400" fill="#898781" text-anchor="start">19.7k</text>
+<text x="376" y="67" font-size="12" font-weight="400" fill="#898781" text-anchor="start">20.1k</text>
 <text x="170" y="97" font-size="12" font-weight="400" fill="#52514e" text-anchor="end">YAML</text>
-<path d="M182,86 h27.9132 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-27.9132 z" fill="#2a78d6"/>
-<text x="221.913" y="97" font-size="12" font-weight="400" fill="#898781" text-anchor="start">3.4k</text>
+<path d="M182,86 h27.3668 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-27.3668 z" fill="#2a78d6"/>
+<text x="221.367" y="97" font-size="12" font-weight="400" fill="#898781" text-anchor="start">3.4k</text>
 <text x="170" y="127" font-size="12" font-weight="400" fill="#52514e" text-anchor="end">Python</text>
-<path d="M182,116 h10.804 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-10.804 z" fill="#2a78d6"/>
-<text x="204.804" y="127" font-size="12" font-weight="400" fill="#898781" text-anchor="start">1.6k</text>
+<path d="M182,116 h27.2096 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-27.2096 z" fill="#2a78d6"/>
+<text x="221.21" y="127" font-size="12" font-weight="400" fill="#898781" text-anchor="start">3.4k</text>
 <text x="170" y="157" font-size="12" font-weight="400" fill="#52514e" text-anchor="end">Markdown</text>
-<rect x="182" y="146" width="5.59285" height="14" fill="#2a78d6"/>
-<text x="195.593" y="157" font-size="12" font-weight="400" fill="#898781" text-anchor="start">592</text>
+<rect x="182" y="146" width="5.88128" height="14" fill="#2a78d6"/>
+<text x="195.881" y="157" font-size="12" font-weight="400" fill="#898781" text-anchor="start">636</text>
 <text x="170" y="187" font-size="12" font-weight="400" fill="#52514e" text-anchor="end">Shell</text>
-<rect x="182" y="176" width="2.06898" height="14" fill="#2a78d6"/>
-<text x="192.069" y="187" font-size="12" font-weight="400" fill="#898781" text-anchor="start">219</text>
+<rect x="182" y="176" width="2.02516" height="14" fill="#2a78d6"/>
+<text x="192.025" y="187" font-size="12" font-weight="400" fill="#898781" text-anchor="start">219</text>
 </svg>
