@@ -29,7 +29,7 @@ Credentials are verifiable on [LinkedIn](https://www.linkedin.com/in/youssef-oma
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/oss-summary-dark.svg">
-  <img alt="Open source summary: 157 merged pull requests, 257 reviews, 139 issues opened, 62 projects with merged work" src="profile/oss-summary-light.svg" width="100%">
+  <img alt="Open source summary: 157 merged pull requests, 257 reviews, 140 issues opened, 62 projects with merged work" src="profile/oss-summary-light.svg" width="100%">
 </picture>
 
 ### Recent merged work
@@ -154,7 +154,7 @@ Open pull requests in 19 more organisations:
 ### Reviews and issues
 
 - Reviewed [257 pull requests](https://github.com/search?q=is%3Apr+reviewed-by%3Ablacksoxx+-author%3Ablacksoxx&type=pullrequests) in [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router), [kai-scheduler/KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler), [loft-sh/vcluster](https://github.com/loft-sh/vcluster) and 54 more.
-- Opened [139 issues](https://github.com/search?q=is%3Aissue+author%3Ablacksoxx+-user%3Ablacksoxx&type=issues) in [finopsfoundation/focus_validator](https://github.com/finopsfoundation/focus_validator), [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router), [kubescape/storage](https://github.com/kubescape/storage) and 31 more.
+- Opened [140 issues](https://github.com/search?q=is%3Aissue+author%3Ablacksoxx+-user%3Ablacksoxx&type=issues) in [finopsfoundation/focus_validator](https://github.com/finopsfoundation/focus_validator), [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router), [kubescape/storage](https://github.com/kubescape/storage) and 31 more.
 
 <p align="center">
 <picture>
@@ -168,7 +168,7 @@ Open pull requests in 19 more organisations:
 </p>
 
 <details>
-<summary>All 138 projects, including 125 open pull requests</summary>
+<summary>All 138 projects, including 126 open pull requests</summary>
 
 | Project | Stars | Merged | Reviewed | Open |
 | --- | ---: | ---: | ---: | ---: |
@@ -211,7 +211,7 @@ Open pull requests in 19 more organisations:
 | [gophercloud/gophercloud](https://github.com/gophercloud/gophercloud) | 1k | [1](https://github.com/gophercloud/gophercloud/pulls?q=is%3Apr+author%3Ablacksoxx+is%3Amerged) | – | – |
 | [dapr/components-contrib](https://github.com/dapr/components-contrib) | 604 | [1](https://github.com/dapr/components-contrib/pulls?q=is%3Apr+author%3Ablacksoxx+is%3Amerged) | – | – |
 | [GoogleCloudPlatform/cluster-toolkit](https://github.com/GoogleCloudPlatform/cluster-toolkit) | 372 | [1](https://github.com/GoogleCloudPlatform/cluster-toolkit/pulls?q=is%3Apr+author%3Ablacksoxx+is%3Amerged) | – | – |
-| [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | 255 | [1](https://github.com/llm-d/llm-d-inference-sim/pulls?q=is%3Apr+author%3Ablacksoxx+is%3Amerged) | – | – |
+| [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | 255 | [1](https://github.com/llm-d/llm-d-inference-sim/pulls?q=is%3Apr+author%3Ablacksoxx+is%3Amerged) | – | [1](https://github.com/llm-d/llm-d-inference-sim/pulls?q=is%3Apr+author%3Ablacksoxx+is%3Aopen) |
 
 <sub>…and 98 more.</sub>
 
