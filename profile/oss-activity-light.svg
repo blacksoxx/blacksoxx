@@ -17,23 +17,23 @@
 <text x="38" y="93" font-size="11" font-weight="400" fill="#898781" text-anchor="end">60</text>
 <line x1="46" y1="60" x2="420" y2="60" stroke="#e1e0d9"/>
 <text x="38" y="64" font-size="11" font-weight="400" fill="#898781" text-anchor="end">80</text>
-<text x="61.5833" y="194" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">14 Sep</text>
-<rect x="143.5" y="170.2" width="10.5833" height="5.8" fill="#2a78d6"/>
-<path d="M174.667,152.9 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v23.1 h-10.5833 z" fill="#2a78d6"/>
-<path d="M187.25,142.75 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v33.25 h-10.5833 z" fill="#eb6834"/>
-<text x="186.25" y="194" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">12 Oct</text>
-<path d="M205.833,135.5 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v40.5 h-10.5833 z" fill="#2a78d6"/>
-<path d="M218.417,109.4 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v66.6 h-10.5833 z" fill="#eb6834"/>
-<path d="M237,119.55 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v56.45 h-10.5833 z" fill="#2a78d6"/>
-<path d="M249.583,65.9 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v110.1 h-10.5833 z" fill="#eb6834"/>
-<path d="M268.167,164.5 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v11.5 h-10.5833 z" fill="#2a78d6"/>
-<path d="M280.75,92 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v84 h-10.5833 z" fill="#eb6834"/>
-<path d="M299.333,160.15 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v15.85 h-10.5833 z" fill="#2a78d6"/>
-<path d="M311.917,113.75 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v62.25 h-10.5833 z" fill="#eb6834"/>
-<text x="310.917" y="194" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">9 Nov</text>
-<path d="M330.5,165.95 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v10.05 h-10.5833 z" fill="#2a78d6"/>
-<rect x="343.083" y="174.55" width="10.5833" height="1.45" fill="#eb6834"/>
-<path d="M361.667,163.05 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v12.95 h-10.5833 z" fill="#2a78d6"/>
-<path d="M392.833,148.55 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v27.45 h-10.5833 z" fill="#2a78d6"/>
-<text x="404.417" y="194" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">30 Nov</text>
+<text x="61.5833" y="194" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">21 Sep</text>
+<rect x="112.333" y="170.2" width="10.5833" height="5.8" fill="#2a78d6"/>
+<path d="M143.5,152.9 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v23.1 h-10.5833 z" fill="#2a78d6"/>
+<path d="M156.083,142.75 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v33.25 h-10.5833 z" fill="#eb6834"/>
+<path d="M174.667,135.5 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v40.5 h-10.5833 z" fill="#2a78d6"/>
+<path d="M187.25,109.4 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v66.6 h-10.5833 z" fill="#eb6834"/>
+<text x="186.25" y="194" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">19 Oct</text>
+<path d="M205.833,119.55 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v56.45 h-10.5833 z" fill="#2a78d6"/>
+<path d="M218.417,65.9 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v110.1 h-10.5833 z" fill="#eb6834"/>
+<path d="M237,164.5 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v11.5 h-10.5833 z" fill="#2a78d6"/>
+<path d="M249.583,92 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v84 h-10.5833 z" fill="#eb6834"/>
+<path d="M268.167,160.15 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v15.85 h-10.5833 z" fill="#2a78d6"/>
+<path d="M280.75,113.75 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v62.25 h-10.5833 z" fill="#eb6834"/>
+<path d="M299.333,165.95 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v10.05 h-10.5833 z" fill="#2a78d6"/>
+<rect x="311.917" y="174.55" width="10.5833" height="1.45" fill="#eb6834"/>
+<text x="310.917" y="194" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">16 Nov</text>
+<path d="M330.5,163.05 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v12.95 h-10.5833 z" fill="#2a78d6"/>
+<path d="M361.667,148.55 a3,3 0 0 1 3,-3 h4.58333 a3,3 0 0 1 3,3 v27.45 h-10.5833 z" fill="#2a78d6"/>
+<text x="404.417" y="194" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">7 Dec</text>
 </svg>
