@@ -8,14 +8,14 @@
 <path d="M182,56 h182 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-182 z" fill="#3987e5"/>
 <text x="376" y="67" font-size="12" font-weight="400" fill="#898781" text-anchor="start">20.8k</text>
 <text x="170" y="97" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="end">Python</text>
-<path d="M182,86 h26.4478 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-26.4478 z" fill="#3987e5"/>
-<text x="220.448" y="97" font-size="12" font-weight="400" fill="#898781" text-anchor="start">3.4k</text>
+<path d="M182,86 h26.3397 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-26.3397 z" fill="#3987e5"/>
+<text x="220.34" y="97" font-size="12" font-weight="400" fill="#898781" text-anchor="start">3.4k</text>
 <text x="170" y="127" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="end">YAML</text>
-<path d="M182,116 h26.3761 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-26.3761 z" fill="#3987e5"/>
-<text x="220.376" y="127" font-size="12" font-weight="400" fill="#898781" text-anchor="start">3.4k</text>
+<path d="M182,116 h26.2683 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-26.2683 z" fill="#3987e5"/>
+<text x="220.268" y="127" font-size="12" font-weight="400" fill="#898781" text-anchor="start">3.4k</text>
 <text x="170" y="157" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="end">Markdown</text>
-<rect x="182" y="146" width="5.69552" height="14" fill="#3987e5"/>
-<text x="195.696" y="157" font-size="12" font-weight="400" fill="#898781" text-anchor="start">636</text>
+<rect x="182" y="146" width="5.70207" height="14" fill="#3987e5"/>
+<text x="195.702" y="157" font-size="12" font-weight="400" fill="#898781" text-anchor="start">639</text>
 <text x="170" y="187" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="end">Shell</text>
 <rect x="182" y="176" width="2" height="14" fill="#3987e5"/>
 <text x="192" y="187" font-size="12" font-weight="400" fill="#898781" text-anchor="start">219</text>

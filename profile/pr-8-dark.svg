@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="118" viewBox="0 0 440 118" role="img" aria-labelledby="title">
-<title id="title">crossplane/crossplane: feat(ops): add spec.timeZone to CronOperation</title>
+<title id="title">crossplane/docs: docs: document the CronOperation timeZone field</title>
 <style>text{font-family:system-ui, -apple-system, "Segoe UI", sans-serif;}</style>
 <clipPath id="frame"><rect x="0.5" y="0.5" width="439" height="117" rx="8"/></clipPath><clipPath id="avatar"><circle cx="30" cy="30" r="10"/></clipPath>
 <rect x="0.5" y="0.5" width="439" height="117" rx="8" fill="#1a1a19" stroke="#ffffff" stroke-opacity="0.10"/>
 <rect x="0.5" y="0.5" width="4" height="117" fill="#3987e5" clip-path="url(#frame)"/>
 <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAIAAAADnC86AAAChElEQVR4nOSXy2sTXxTHz71zM0kmk1/6a5uOGmlaF2kpWSj1gYIggor7FurCP6QgCIIbdy7cuHJREEHErS4KAUW6bkHRgFrQsWmhNsPk0cxDTHJsamaSO5lrXPg9i557ei8fzgsm7MjFBfgbouj8M2CGDq8IwNn/45fG1CklIlP6vWGvl2svSoZet/AKl0igHp9OxW7PaLPJGAbashz3qb53r7htWA7GxJV66VhqZX6ym/qzbpQsZUaenclmYkww+EpavTOrSYRgwENZJbKy6KhRrqQlNTuHvq/+Y/TRqeMKkzDgKTea/6DN6Ymos/o25nsrUMY3MiOjcu8aunK+KE/rAHDzQnVMtTEeDnx9QkXXUy3q16YPMoNr+Tr+KwRYAphRfUvnHqa27ORkA11f9R/CJKOMes+U2+xrq8KdGlUcARkTn0luUtt9/c16zj53xoFy5TfKe1EodTCwAOoA4IN97aEtSKIrBuyxOd1WgNx9ehVPocGe+9ptBcgt00ULJDFTzTlNbSrpT+XM2HdfO61JXeCkcmVMZEueLuFJQK7BeiyWKgA8GDUseGBqKHAYKhe4bgWmupaILxCzTotblJ8KAPufSwLAAPBgVeXfV9uomGvv8RTuK3PjC0vFnfkpC3P13X7brO08fGlvlzEg4pfEuZz96fxlODpOKDmRlondbr5uuJWG61T360XdKGw45Sq+EATutLW7eVLdrZgmACw/N998bPC+DNTjbiOEjGsTSiKBARgS+Bc7nlAwMCxwi53WNCbLGBgWuMWWJKnPJYFg23HRBcc98P84+NU7o/kX9irW+mYFwwHEeC8etltPNovfaloq8vj1zq5p8z4Lv8fh9WMAE93ge9xVBYwAAAAASUVORK5CYII=" x="20" y="20" width="20" height="20" clip-path="url(#avatar)"/>
-<text x="48" y="34" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">crossplane/crossplane</text>
-<text x="20" y="62" font-size="14" font-weight="600" fill="#f0efec" text-anchor="start">feat(ops): add spec.timeZone to CronOperation</text>
-<text x="20" y="100" font-size="12" font-weight="400" fill="#898781" text-anchor="start">Merged 2 Dec 2026  ·  +182 −18  ·  Go</text>
+<text x="48" y="34" font-size="12" font-weight="400" fill="#c3c2b7" text-anchor="start">crossplane/docs</text>
+<text x="20" y="62" font-size="14" font-weight="600" fill="#f0efec" text-anchor="start">docs: document the CronOperation timeZone field</text>
+<text x="20" y="100" font-size="12" font-weight="400" fill="#898781" text-anchor="start">Merged 2 Dec 2026  ·  +30 −7  ·  Markdown</text>
 </svg>
